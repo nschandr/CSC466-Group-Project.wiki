@@ -1,1 +1,0 @@
-Group Project Pitch/Summary
