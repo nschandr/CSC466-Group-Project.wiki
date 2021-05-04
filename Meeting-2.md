@@ -12,8 +12,8 @@ Attendees: Nithya, Casey, Brandon
 
 Agenda:
 
-Fine tune chat bot idea
+* Fine tune chat bot idea to CS class recommendation
 
-Data creation
+* Data creation
 
-Model preparation
+* Model preparation
