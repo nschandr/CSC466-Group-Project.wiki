@@ -19,3 +19,5 @@ Agenda:
 * Data creation
 
 * Model preparation
+
+* Edit proposal 
