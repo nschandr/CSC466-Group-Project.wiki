@@ -18,6 +18,4 @@ Agenda:
 
 * Finish preprocessing data
 
-* Fit the data to the model
-
-* Create Training and Testing set data
+* Adjust model to work with new data style/format
