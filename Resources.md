@@ -8,6 +8,6 @@
 
 [CSC flowchart](https://flowcharts.calpoly.edu/downloads/mymap/17-19.52CSCBSU.pdf)
 
-[CSC course description](https://catalog.calpoly.edu/collegesandprograms/collegeofengineering/computersciencesoftwareengineering/bscomputerscience/)
+[CSC degree requirements](https://catalog.calpoly.edu/collegesandprograms/collegeofengineering/computersciencesoftwareengineering/bscomputerscience/)
 
 [CSC course catalog](https://catalog.calpoly.edu/coursesaz/csc/)
