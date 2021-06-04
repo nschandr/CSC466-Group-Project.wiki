@@ -1,5 +1,3 @@
-[https://data-flair.training/blogs/python-chatbot-project/](https://data-flair.training/blogs/python-chatbot-project/)
-
 [https://www.kdd.org/kdd2017/papers/view/deepprobe-information-directed-sequence-understanding-and-chatbot-design-vi/](https://www.kdd.org/kdd2017/papers/view/deepprobe-information-directed-sequence-understanding-and-chatbot-design-vi/)
 
 [Colab with the Data](https://colab.research.google.com/drive/1YyRWkPjSZJrQUCStxRYlhA87UkhJM_Gi?usp=sharing)
