@@ -8,4 +8,4 @@ Meeting #4: 1 hour
 
 Meeting #5: 30 minutes
  
-Meeting #6: 4 hours
+Meeting #6: 4.5 hours
